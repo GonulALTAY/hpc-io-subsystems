@@ -1,0 +1,13 @@
+repeat,operation,total_bytes,request_bytes,requests,seconds,MiB_per_s,scope
+0,write_os_buffered,8388608,8388608,1,0.001401676,5707.453077601386,local filesystem; buffering and backing storage unknown
+0,write_plus_fsync,8388608,8388608,1,0.00450525,1775.7061206370347,local filesystem; buffering and backing storage unknown
+0,permuted_read,8388608,4096,2048,0.00456504,1752.4490475439425,"local buffered read; possible warm cache, not device IOPS"
+0,sequential_read,8388608,4096,2048,0.00151083,5295.102691897831,"local buffered read; possible warm cache, not device IOPS"
+1,write_os_buffered,8388608,8388608,1,0.00141072,5670.863105364636,local filesystem; buffering and backing storage unknown
+1,write_plus_fsync,8388608,8388608,1,0.003778658,2117.153761996984,local filesystem; buffering and backing storage unknown
+1,sequential_read,8388608,4096,2048,0.001605062,4984.231138734828,"local buffered read; possible warm cache, not device IOPS"
+1,permuted_read,8388608,4096,2048,0.001732363,4617.969790396123,"local buffered read; possible warm cache, not device IOPS"
+2,write_os_buffered,8388608,8388608,1,0.001791452,4465.651326410085,local filesystem; buffering and backing storage unknown
+2,write_plus_fsync,8388608,8388608,1,0.004569968,1750.5593036975315,local filesystem; buffering and backing storage unknown
+2,permuted_read,8388608,4096,2048,0.001689079,4736.308958906007,"local buffered read; possible warm cache, not device IOPS"
+2,sequential_read,8388608,4096,2048,0.001332562,6003.473009135785,"local buffered read; possible warm cache, not device IOPS"

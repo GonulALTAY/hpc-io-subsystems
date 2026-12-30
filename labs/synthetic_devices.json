@@ -1,0 +1,8 @@
+{
+  "provenance":"Fictional device profiles used to teach fixed-latency and bandwidth trade-offs, not real hardware specifications",
+  "profiles":[
+    {"name":"A: seek-limited","random_latency_us":7000,"sequential_latency_us":100,"bandwidth_MBps":180},
+    {"name":"B: low-latency","random_latency_us":90,"sequential_latency_us":60,"bandwidth_MBps":550},
+    {"name":"C: high-bandwidth","random_latency_us":35,"sequential_latency_us":25,"bandwidth_MBps":4000}
+  ]
+}

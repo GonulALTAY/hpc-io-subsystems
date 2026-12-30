@@ -1,0 +1,25 @@
+test_crc_single_flips (test_models.Basic.test_crc_single_flips) ... ok
+test_dma_units (test_models.Basic.test_dma_units) ... ok
+test_hamming_all_single_errors (test_models.Basic.test_hamming_all_single_errors) ... ok
+test_hamming_double_wrong (test_models.Basic.test_hamming_double_wrong) ... ok
+test_notification_fixed_arrivals (test_models.Basic.test_notification_fixed_arrivals) ... ok
+test_parity_double_flip (test_models.Basic.test_parity_double_flip) ... ok
+test_poll_demand_tradeoff (test_models.Basic.test_poll_demand_tradeoff) ... ok
+test_bdp (test_models.Network.test_bdp) ... ok
+test_disconnected (test_models.Network.test_disconnected) ... ok
+test_loopback (test_models.Network.test_loopback) ... ok
+test_min_latency_route (test_models.Network.test_min_latency_route) ... ok
+test_queue_drops (test_models.Network.test_queue_drops) ... ok
+test_queue_no_drops (test_models.Network.test_queue_no_drops) ... ok
+test_widest_route (test_models.Network.test_widest_route) ... ok
+test_window_bound (test_models.Network.test_window_bound) ... ok
+test_bandwidth_cap (test_models.Storage.test_bandwidth_cap) ... ok
+test_failure_tail (test_models.Storage.test_failure_tail) ... ok
+test_local_bounded_file (test_models.Storage.test_local_bounded_file) ... ok
+test_queue_depth_monotonic (test_models.Storage.test_queue_depth_monotonic) ... ok
+test_raid (test_models.Storage.test_raid) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.031s
+
+OK

@@ -1,0 +1,68 @@
+NumPy: 2.3.5
+  5 us: poll delay p95=4.69 us, CPU demand=10.00%; IRQ=2.00 us and 1.50%
+ 10 us: poll delay p95=9.44 us, CPU demand=5.00%; IRQ=2.00 us and 1.50%
+ 25 us: poll delay p95=23.67 us, CPU demand=2.00%; IRQ=2.00 us and 1.50%
+ 50 us: poll delay p95=47.75 us, CPU demand=1.00%; IRQ=2.00 us and 1.50%
+100 us: poll delay p95=94.27 us, CPU demand=0.50%; IRQ=2.00 us and 1.50%
+250 us: poll delay p95=236.79 us, CPU demand=0.20%; IRQ=2.00 us and 1.50%
+{'bytes': 64, 'link_time_us': 0.064, 'pio_cpu_demand_us': 0.64, 'dma_cpu_demand_us': 3}
+{'bytes': 256, 'link_time_us': 0.256, 'pio_cpu_demand_us': 2.56, 'dma_cpu_demand_us': 3}
+{'bytes': 4096, 'link_time_us': 4.096, 'pio_cpu_demand_us': 40.96, 'dma_cpu_demand_us': 3}
+{'bytes': 65536, 'link_time_us': 65.536, 'pio_cpu_demand_us': 655.36, 'dma_cpu_demand_us': 3}
+{'bytes': 1048576, 'link_time_us': 1048.576, 'pio_cpu_demand_us': 10485.76, 'dma_cpu_demand_us': 3}
+[0] parity detected True CRC detected True
+[0, 1] parity detected False CRC detected True
+[5, 13] parity detected False CRC detected True
+flipped position 1 syndrome 1 decoded 1010
+flipped position 2 syndrome 2 decoded 1010
+flipped position 3 syndrome 3 decoded 1010
+flipped position 4 syndrome 4 decoded 1010
+flipped position 5 syndrome 5 decoded 1010
+flipped position 6 syndrome 6 decoded 1010
+flipped position 7 syndrome 7 decoded 1010
+double flip: (2, 3, (0, 1, 0, 1, 0, 1, 0)) original: (1, 0, 1, 1, 0, 1, 0)
+PASS 01_basic_io.ipynb: 5 code cells
+NumPy: 2.3.5
+A: seek-limited random Q1 0.583 Q16 9.332 MB/s bound
+A: seek-limited sequential Q1 33.367 Q16 180.0 MB/s bound
+B: low-latency random Q1 42.033 Q16 550.0 MB/s bound
+B: low-latency sequential Q1 60.729 Q16 550.0 MB/s bound
+C: high-bandwidth random Q1 113.702 Q16 1819.232 MB/s bound
+C: high-bandwidth sequential Q1 157.393 Q16 2518.291 MB/s bound
+{'level': 0, 'drives': 4, 'data_drive_equivalents': 4, 'tolerated_failures': 0, 'ideal_exceedance_probability': 0.18549374999999999}
+{'level': 1, 'drives': 2, 'data_drive_equivalents': 1, 'tolerated_failures': 1, 'ideal_exceedance_probability': 0.0025000000000000005}
+{'level': 5, 'drives': 4, 'data_drive_equivalents': 3, 'tolerated_failures': 1, 'ideal_exceedance_probability': 0.014018750000000003}
+{'level': 6, 'drives': 4, 'data_drive_equivalents': 2, 'tolerated_failures': 2, 'ideal_exceedance_probability': 0.0004812500000000001}
+write_os_buffered samples: [11026.56, 11022.78, 12181.62] median: 11026.56 MiB/s
+write_plus_fsync samples: [1389.12, 1741.12, 2594.32] median: 1741.12 MiB/s
+sequential_read samples: [5319.97, 5152.17, 5035.83] median: 5152.17 MiB/s
+permuted_read samples: [1811.27, 4014.63, 3686.62] median: 3686.62 MiB/s
+PASS 02_storage.ipynb: 4 code cells
+NumPy: 2.3.5
+latency {'path': ('A', 'B', 'D'), 'one_way_ms': 0.2, 'bottleneck_Gbps': 10}
+widest {'path': ('A', 'C', 'D'), 'one_way_ms': 0.6, 'bottleneck_Gbps': 100}
+RTT=0.1 ms, W=65536 bytes: {'bdp_bytes': 125000.0, 'ideal_Gbps': 5.24288}
+RTT=0.1 ms, W=1250000 bytes: {'bdp_bytes': 125000.0, 'ideal_Gbps': 10}
+RTT=0.1 ms, W=12500000 bytes: {'bdp_bytes': 125000.0, 'ideal_Gbps': 10}
+RTT=1 ms, W=65536 bytes: {'bdp_bytes': 1250000.0, 'ideal_Gbps': 0.524288}
+RTT=1 ms, W=1250000 bytes: {'bdp_bytes': 1250000.0, 'ideal_Gbps': 10}
+RTT=1 ms, W=12500000 bytes: {'bdp_bytes': 1250000.0, 'ideal_Gbps': 10}
+RTT=10 ms, W=65536 bytes: {'bdp_bytes': 12500000.0, 'ideal_Gbps': 0.0524288}
+RTT=10 ms, W=1250000 bytes: {'bdp_bytes': 12500000.0, 'ideal_Gbps': 1.0}
+RTT=10 ms, W=12500000 bytes: {'bdp_bytes': 12500000.0, 'ideal_Gbps': 10}
+0.5 8 drop 0.0 p95 wait ms 0.0
+0.5 32 drop 0.0 p95 wait ms 0.0
+0.5 128 drop 0.0 p95 wait ms 0.0
+0.9 8 drop 0.0 p95 wait ms 0.0
+0.9 32 drop 0.0 p95 wait ms 0.0
+0.9 128 drop 0.0 p95 wait ms 0.0
+1.1 8 drop 0.0875 p95 wait ms 0.08291
+1.1 32 drop 0.0755 p95 wait ms 0.37091
+1.1 128 drop 0.0275 p95 wait ms 1.52182
+1.5 8 drop 0.33 p95 wait ms 0.084
+1.5 32 drop 0.318 p95 wait ms 0.372
+1.5 128 drop 0.27 p95 wait ms 1.524
+payload bytes 64 median us 22.845 p95 us 129.034 n 30
+payload bytes 1024 median us 31.848 p95 us 70.518 n 30
+payload bytes 4096 median us 25.498 p95 us 128.561 n 30
+PASS 03_networking.ipynb: 5 code cells

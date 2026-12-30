@@ -1,0 +1,51 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "os_family": "Linux",
+  "integrity_demo": {
+    "parity_one_detected": true,
+    "parity_two_detected": false,
+    "crc_one_detected": true,
+    "crc_two_detected": true
+  },
+  "notification_rows": 18,
+  "device_rows": 72,
+  "raid_rows": 16,
+  "local_file_rows": 12,
+  "file_median_MiBps": {
+    "write_os_buffered": 5670.863105364636,
+    "write_plus_fsync": 1775.7061206370347,
+    "sequential_read": 5295.102691897831,
+    "permuted_read": 4617.969790396123
+  },
+  "routes": [
+    {
+      "objective": "latency",
+      "path": [
+        "A",
+        "B",
+        "D"
+      ],
+      "one_way_ms": 0.2,
+      "bottleneck_Gbps": 10
+    },
+    {
+      "objective": "widest",
+      "path": [
+        "A",
+        "C",
+        "D"
+      ],
+      "one_way_ms": 0.6,
+      "bottleneck_Gbps": 100
+    }
+  ],
+  "network_queue_rows": 12,
+  "loopback_median_rtt_us": {
+    "64": 21.6275,
+    "1024": 22.823999999999998,
+    "4096": 33.495
+  },
+  "scope": "Models are synthetic; local observations are one process/environment, not HPC, SSD/HDD, RDMA, production network or cluster benchmarks."
+}
