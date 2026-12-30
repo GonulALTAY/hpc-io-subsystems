@@ -2,7 +2,7 @@
 
 **Computer architecture · Storage systems · Network communication · Reproducible performance analysis**
 
-An independent English-language academic teaching and self-study portfolio prepared for Dr. Gönül Altay, computer engineer, vocational educator, Cisco Networking Academy instructor and researcher. The material connects processor-to-device interaction with data-intensive workloads, storage reliability and communication bottlenecks.
+The material connects processor-to-device interaction with data-intensive workloads, storage reliability and communication bottlenecks.
 
 The focus is not memorizing device names or protocol layers, but learning to identify a bottleneck, choose appropriate metrics, design a controlled experiment and explain what the result actually supports.
 
